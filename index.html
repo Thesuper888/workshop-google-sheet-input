@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Sheets Input Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="form-panel" aria-labelledby="page-title">
+      <div class="heading">
+        <p class="eyebrow">Google Sheets Input</p>
+        <h1 id="page-title">Submit Data</h1>
+      </div>
+
+      <form id="sheet-form" novalidate>
+        <div class="field">
+          <label for="submittedBy">Submitted By</label>
+          <input id="submittedBy" name="submittedBy" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="jobProject">Job / Project</label>
+          <input id="jobProject" name="jobProject" type="text" required>
+        </div>
+
+        <div class="field">
+          <label for="inputType">Input Type</label>
+          <input id="inputType" name="inputType" type="text" required>
+        </div>
+
+        <div class="field">
+          <label for="inputText">Input Text</label>
+          <textarea id="inputText" name="inputText" rows="5" required></textarea>
+        </div>
+
+        <button id="submit-button" type="submit">Submit</button>
+        <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
